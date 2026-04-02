@@ -1,0 +1,12 @@
+[project]
+name = "tech-research-crew"
+version = "0.1.0"
+description = "AI Crew untuk riset Teknologi menggunakan CrewAI + NVIDIA NIM"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "crewai>=1.12.2",
+    "crewai-tools>=1.12.2",
+    "langchain-openai>=1.1.12",
+    "python-dotenv>=1.1.1",
+]
